@@ -5,68 +5,65 @@ const CONFIG_SEMANAL = {
     firmaPublicaciones: "Angela Aliaga | Agente Inmobiliario",
     whatsappPublicaciones: "WhatsApp: https://wa.me/51943898101",
     whatsappDestino: "",
-    titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
+    titulo: "Calendario Diciembre 2026",
+    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 24 de noviembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🏡❤️ ¡Mi lugar favorito de una casa no siempre es el más grande!
+            diaSemana: "Martes 1 de diciembre",
+            imagenes: ["img/1.jpg"],
+            copy: `🏡❤️ ¡Creo que un buen hogar comienza con una buena historia!
 
-✨ Puede ser una cocina llena de recuerdos, un comedor familiar o ese rincón donde compartimos momentos especiales.
+✨ Me encanta conocer a las personas, escuchar sus experiencias y descubrir qué significa para ellas encontrar su lugar ideal.
 
-💛 Porque el verdadero valor de un hogar no siempre se mide en metros cuadrados, sino en las historias que vivimos en él.
+🤝 El mundo inmobiliario me permite conectar con esas historias y acompañar sueños y proyectos que van más allá de una propiedad.
 
-💬 ¿Qué espacio de tu casa tiene un significado especial para ti? 🥰`
+💛 Porque no solo se trata de encontrar una casa, sino de ser parte de una nueva etapa.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 26 de noviembre",
-            imagenes: ["img/26.jpg"],
-            copy: `🏡 ¡DEPARTAMENTO CON AIRES EN SURCO!
+            diaSemana: "Jueves 3 de diciembre",
+            imagenes: ["img/3.jpg"],
+            copy: `🏡 ¡DEPARTAMENTO CON AIRES EN VENTA – SURCO!
 
-✨ Más espacio para disfrutar y crear tu propia terraza.
-
-📍 Av. Guardia Civil – Surco
+📍 Av. Guardia Civil
 💰 USD 130,000 (negociable)
 
 ✅ 90 m² + aires independizados.
 ✅ 4 dormitorios y 3 baños.
 ✅ Sala-comedor, cocina y lavandería.
-✅ Piso 9 con vista exterior.
+✅ Noveno piso con vista exterior.
 ✅ 1 cochera en sótano.
 
-🌿 ¡Un hogar con mucho potencial!
-
-📲 Agenda tu visita.`
+✨ ¡Ideal para diseñar tu propia terraza!`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 27 de noviembre",
-            imagenes: ["img/27.jpg"],
-            copy: `🏡✨ ¿Cuánto espacio de almacenamiento necesita tu familia?
+            diaSemana: "Viernes 4 de diciembre",
+            imagenes: ["img/4.jpg"],
+            copy: `🔑 ¡TRANSFORMA TU PROPIEDAD EN UNA GRAN OPORTUNIDAD!
 
-🧳 Maletas, ropa de temporada, documentos y objetos cotidianos… ¡todo necesita su lugar!
+Vende o alquila tu inmueble con una estrategia comercial diseñada para atraer compradores y clientes potenciales.
 
-📦 Contar con espacios de almacenamiento adecuados ayuda a mantener el hogar organizado, cómodo y funcional.
+Mi experiencia, compromiso y dedicación al servicio de tus objetivos.
 
-💡 Porque un hogar bien distribuido también se disfruta en lo que no está a la vista. ❤️`
+📲 ¡Conversemos y demos el primer paso!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 28 de noviembre",
-            imagenes: ["img/28.jpg"],
-            copy: `🏡 ¿SABÍAS QUE PUEDES USAR TU CTS PARA COMPRAR UNA VIVIENDA?
+            diaSemana: "Sábado 5 de diciembre",
+            imagenes: ["img/5.jpg"],
+            copy: `🏡 ¿Vas a alquilar por primera vez?
 
-💰 En Perú, puedes destinar hasta el 80% de tu CTS para la compra, construcción o mejora de tu primera vivienda, cumpliendo los requisitos legales.
+Antes de firmar el contrato, ten en cuenta:
 
-🏠 Una alternativa que puede ayudarte a dar el siguiente paso hacia tu hogar propio.
-
-✨ ¡Conocer tus opciones también es parte de comprar inteligentemente!`
+✅ Consulta los gastos de mantenimiento y servicios.
+✅ Revisa el estado del inmueble.
+✅ Verifica las condiciones de la garantía.
+✅ Confirma el plazo y las condiciones del contrato.`
         }
     ]
 };
