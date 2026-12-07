@@ -6,64 +6,69 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "WhatsApp: https://wa.me/51943898101",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
+    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 1 de diciembre",
-            imagenes: ["img/1.jpg"],
-            copy: `🏡❤️ ¡Creo que un buen hogar comienza con una buena historia!
-
-✨ Me encanta conocer a las personas, escuchar sus experiencias y descubrir qué significa para ellas encontrar su lugar ideal.
-
-🤝 El mundo inmobiliario me permite conectar con esas historias y acompañar sueños y proyectos que van más allá de una propiedad.
-
-💛 Porque no solo se trata de encontrar una casa, sino de ser parte de una nueva etapa.`
+            diaSemana: "Martes 8 de diciembre",
+            imagenes: ["img/8.jpg"],
+            copy: `🕊️💙 Este 8 de diciembre celebremos con gratitud, esperanza y un corazón lleno de fe. ¡Bendecido día! ✨`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 3 de diciembre",
-            imagenes: ["img/3.jpg"],
-            copy: `🏡 ¡DEPARTAMENTO CON AIRES EN VENTA – SURCO!
+            diaSemana: "Jueves 10 de diciembre",
+            imagenes: ["img/10.jpg"],
+            copy: `💡 TIP INMOBILIARIO | EVITA SOBREVALORAR TU PROPIEDAD
 
-📍 Av. Guardia Civil
-💰 USD 130,000 (negociable)
+Establecer un precio demasiado elevado puede reducir el interés de los compradores y prolongar el tiempo de venta.
 
-✅ 90 m² + aires independizados.
-✅ 4 dormitorios y 3 baños.
-✅ Sala-comedor, cocina y lavandería.
-✅ Noveno piso con vista exterior.
-✅ 1 cochera en sótano.
+Antes de fijar el precio:
 
-✨ ¡Ideal para diseñar tu propia terraza!`
+✅ Analiza propiedades similares en la zona.
+✅ Considera las condiciones actuales del mercado.
+✅ Evalúa las características de tu inmueble.
+✅ Solicita una valoración profesional.
+
+🏡 Un precio competitivo desde el inicio puede generar mayor interés y mejores oportunidades de negociación.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 4 de diciembre",
-            imagenes: ["img/4.jpg"],
-            copy: `🔑 ¡TRANSFORMA TU PROPIEDAD EN UNA GRAN OPORTUNIDAD!
+            diaSemana: "Viernes 11 de diciembre",
+            imagenes: ["img/11.jpg"],
+            copy: `🏡 ¡TU PRÓXIMO HOGAR EN SURCO!
 
-Vende o alquila tu inmueble con una estrategia comercial diseñada para atraer compradores y clientes potenciales.
+📍 Av. Guardia Civil.
 
-Mi experiencia, compromiso y dedicación al servicio de tus objetivos.
+▪️ 90 m² + aires independizados.
+▪️ 4 dormitorios y 3 baños.
+▪️ Piso 9 con vista exterior.
+▪️ 1 cochera.
 
-📲 ¡Conversemos y demos el primer paso!`
+✨ Crea tu propia terraza y disfruta de un espacio a tu medida.
+
+💰 USD 130,000 (negociable).
+
+📩 ¡Coordina tu visita!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 5 de diciembre",
-            imagenes: ["img/5.jpg"],
-            copy: `🏡 ¿Vas a alquilar por primera vez?
+            diaSemana: "Sábado 12 de diciembre",
+            imagenes: ["img/12.jpg"],
+            copy: `¿QUÉ ES LA LIQUIDEZ INMOBILIARIA?
 
-Antes de firmar el contrato, ten en cuenta:
+Es la facilidad con la que una propiedad puede venderse y convertirse en dinero sin reducir considerablemente su precio.
 
-✅ Consulta los gastos de mantenimiento y servicios.
-✅ Revisa el estado del inmueble.
-✅ Verifica las condiciones de la garantía.
-✅ Confirma el plazo y las condiciones del contrato.`
+¿Qué factores influyen?
+
+📍 Ubicación y demanda de la zona.
+💰 Precio acorde al mercado.
+🏡 Estado de conservación.
+📋 Documentación en regla.
+
+🔑 Una propiedad con mayor liquidez tiene más posibilidades de venderse en menor tiempo.`
         }
     ]
 };
