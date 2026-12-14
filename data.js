@@ -6,69 +6,68 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "WhatsApp: https://wa.me/51943898101",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
+    rangoFechas: "Semana del martes 15 al sábado 19 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 8 de diciembre",
-            imagenes: ["img/8.jpg"],
-            copy: `🕊️💙 Este 8 de diciembre celebremos con gratitud, esperanza y un corazón lleno de fe. ¡Bendecido día! ✨`
+            diaSemana: "Martes 15 de diciembre",
+            imagenes: ["img/15.jpg"],
+            copy: `🏡 ¿Cuánto cuesta realmente mantener una vivienda?
+
+El precio de compra o alquiler no es el único gasto que debes considerar.
+
+💰 Incluye en tu presupuesto los servicios, impuestos, mantenimiento y posibles reparaciones.
+
+Anticipar estos gastos te permitirá organizar tus finanzas y evitar imprevistos.
+
+🔑 El hogar ideal también debe adaptarse a tu economía.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 10 de diciembre",
-            imagenes: ["img/10.jpg"],
-            copy: `💡 TIP INMOBILIARIO | EVITA SOBREVALORAR TU PROPIEDAD
+            diaSemana: "Jueves 17 de diciembre",
+            imagenes: ["img/17.jpg"],
+            copy: `🏡 DEPARTAMENTO CON AIRES EN VENTA | SURCO
+💰 USD 130,000 (negociable)
 
-Establecer un precio demasiado elevado puede reducir el interés de los compradores y prolongar el tiempo de venta.
-
-Antes de fijar el precio:
-
-✅ Analiza propiedades similares en la zona.
-✅ Considera las condiciones actuales del mercado.
-✅ Evalúa las características de tu inmueble.
-✅ Solicita una valoración profesional.
-
-🏡 Un precio competitivo desde el inicio puede generar mayor interés y mejores oportunidades de negociación.`
-        },
-
-        {
-            tipo: "video",
-            diaSemana: "Viernes 11 de diciembre",
-            imagenes: ["img/11.jpg"],
-            copy: `🏡 ¡TU PRÓXIMO HOGAR EN SURCO!
-
-📍 Av. Guardia Civil.
+📍 Ubicado en Av. Guardia Civil.
 
 ▪️ 90 m² + aires independizados.
 ▪️ 4 dormitorios y 3 baños.
-▪️ Piso 9 con vista exterior.
+▪️ Noveno piso con vista exterior.
 ▪️ 1 cochera.
 
-✨ Crea tu propia terraza y disfruta de un espacio a tu medida.
+✨ Aprovecha los aires para diseñar tu propia terraza y crear un espacio único para disfrutar en familia.
 
-💰 USD 130,000 (negociable).
+📲 ¡Agenda tu visita y descubre todo su potencial!`
+        },
 
-📩 ¡Coordina tu visita!`
+        {
+            tipo: "video",
+            diaSemana: "Viernes 18 de diciembre",
+            imagenes: ["img/18.jpg"],
+            copy: `🐾 ¿Tu próximo hogar es ideal para tus mascotas?
+
+Antes de mudarte, verifica si el edificio permite mascotas, qué áreas comunes pueden utilizar y si los espacios se adaptan a sus necesidades.
+
+Estos detalles pueden marcar la diferencia en su bienestar y convivencia.
+
+🏡 El hogar ideal debe ser cómodo para todos los integrantes de la familia.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 12 de diciembre",
-            imagenes: ["img/12.jpg"],
-            copy: `¿QUÉ ES LA LIQUIDEZ INMOBILIARIA?
+            diaSemana: "Sábado 19 de diciembre",
+            imagenes: ["img/19.jpg"],
+            copy: `🏙️ Jesús María lidera las ventas inmobiliarias en Lima Moderna
 
-Es la facilidad con la que una propiedad puede venderse y convertirse en dinero sin reducir considerablemente su precio.
+Con 1,070 viviendas vendidas durante los primeros cuatro meses de 2026, Jesús María destaca por su dinamismo inmobiliario.
 
-¿Qué factores influyen?
+Su ubicación, conectividad y cercanía a servicios lo convierten en una alternativa atractiva para vivir o invertir.
 
-📍 Ubicación y demanda de la zona.
-💰 Precio acorde al mercado.
-🏡 Estado de conservación.
-📋 Documentación en regla.
+🏡 ¿Lo considerarías para tu próxima inversión?
 
-🔑 Una propiedad con mayor liquidez tiene más posibilidades de venderse en menor tiempo.`
+Fuente: La República – CODIP, 13 de diciembre de 2026.`
         }
     ]
 };
