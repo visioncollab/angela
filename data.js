@@ -6,68 +6,71 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "WhatsApp: https://wa.me/51943898101",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 15 al sábado 19 de diciembre",
+    rangoFechas: "Semana del martes 22 al sábado 26 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 15 de diciembre",
-            imagenes: ["img/15.jpg"],
-            copy: `🏡 ¿Cuánto cuesta realmente mantener una vivienda?
+            diaSemana: "Martes 22 de diciembre",
+            imagenes: ["img/22.jpg"],
+            copy: `🎄 ¿Qué tradición navideña nunca falta en tu hogar?
 
-El precio de compra o alquiler no es el único gasto que debes considerar.
+Armar el árbol, preparar una receta familiar o decorar juntos la casa. ✨
 
-💰 Incluye en tu presupuesto los servicios, impuestos, mantenimiento y posibles reparaciones.
+Son esos pequeños momentos los que llenan de vida nuestro hogar y crean recuerdos inolvidables. ❤️
 
-Anticipar estos gastos te permitirá organizar tus finanzas y evitar imprevistos.
-
-🔑 El hogar ideal también debe adaptarse a tu economía.`
+💬 Cuéntame, ¿cuál es tu tradición favorita?`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 17 de diciembre",
-            imagenes: ["img/17.jpg"],
-            copy: `🏡 DEPARTAMENTO CON AIRES EN VENTA | SURCO
-💰 USD 130,000 (negociable)
+            diaSemana: "Miercoles 23 de diciembre",
+            imagenes: ["img/23.jpg"],
+            copy: `🏡 DEPARTAMENTO CON AIRES PROPIOS | SURCO
 
-📍 Ubicado en Av. Guardia Civil.
+💰 US$ 130,000 (negociable)
+📍 Av. Guardia Civil.
 
 ▪️ 90 m² + aires independizados.
 ▪️ 4 dormitorios y 3 baños.
-▪️ Noveno piso con vista exterior.
+▪️ Piso 9 con vista exterior.
 ▪️ 1 cochera.
 
-✨ Aprovecha los aires para diseñar tu propia terraza y crear un espacio único para disfrutar en familia.
+✨ ¡Diseña tu propia terraza y amplía tus posibilidades!
 
-📲 ¡Agenda tu visita y descubre todo su potencial!`
-        },
-
-        {
-            tipo: "video",
-            diaSemana: "Viernes 18 de diciembre",
-            imagenes: ["img/18.jpg"],
-            copy: `🐾 ¿Tu próximo hogar es ideal para tus mascotas?
-
-Antes de mudarte, verifica si el edificio permite mascotas, qué áreas comunes pueden utilizar y si los espacios se adaptan a sus necesidades.
-
-Estos detalles pueden marcar la diferencia en su bienestar y convivencia.
-
-🏡 El hogar ideal debe ser cómodo para todos los integrantes de la familia.`
+📲 ¡Agenda tu visita!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 19 de diciembre",
-            imagenes: ["img/19.jpg"],
-            copy: `🏙️ Jesús María lidera las ventas inmobiliarias en Lima Moderna
+            diaSemana: "Jueves 24 de diciembre",
+            imagenes: ["img/24.jpg"],
+            copy: `🎄 La magia de la Navidad está en los momentos que compartimos.
 
-Con 1,070 viviendas vendidas durante los primeros cuatro meses de 2026, Jesús María destaca por su dinamismo inmobiliario.
+Que sus hogares se llenen de abrazos, alegría y recuerdos inolvidables. 🏡
 
-Su ubicación, conectividad y cercanía a servicios lo convierten en una alternativa atractiva para vivir o invertir.
+Gracias por su confianza y por permitirme ser parte de sus proyectos durante este año.
 
-🏡 ¿Lo considerarías para tu próxima inversión?
+✨ ¡Feliz Navidad, llena de amor y unión familiar!
 
-Fuente: La República – CODIP, 13 de diciembre de 2026.`
+Con cariño, Angela.`
+        },
+
+        {
+            tipo: "video",
+            diaSemana: "Sábado 26 de diciembre",
+            imagenes: ["img/26.jpg"],
+            copy: `☀️ ¿Buscas un departamento fresco para el verano?
+
+Antes de comprar o alquilar, presta atención a estos detalles:
+
+🧭 Orientación de las ventanas y exposición al sol.
+🍃 Ventilación cruzada para favorecer la circulación del aire.
+🌳 Presencia de árboles y espacios con sombra.
+🏢 Aislamiento térmico de techos y paredes.
+
+Una buena elección puede mejorar tu confort y reducir el consumo de aire acondicionado.
+
+🏡 Tu próximo hogar debe sentirse tan bien como se ve.`
         }
     ]
 };
