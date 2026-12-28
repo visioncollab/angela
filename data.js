@@ -6,71 +6,78 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "WhatsApp: https://wa.me/51943898101",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 22 al sábado 26 de diciembre",
+    rangoFechas: "Semana del lunes 28 al sábado 31 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 22 de diciembre",
-            imagenes: ["img/22.jpg"],
-            copy: `🎄 ¿Qué tradición navideña nunca falta en tu hogar?
+            diaSemana: "Lunes 28 de diciembre",
+            imagenes: ["img/28.jpg"],
+            copy: `🏡 ¿El área que compras es realmente la que puedes utilizar?
 
-Armar el árbol, preparar una receta familiar o decorar juntos la casa. ✨
+Antes de adquirir un departamento, conoce la diferencia entre el área ocupada y el área techada.
 
-Son esos pequeños momentos los que llenan de vida nuestro hogar y crean recuerdos inolvidables. ❤️
+📐 Área ocupada: incluye espacios techados y sin techar, como terrazas o patios.
 
-💬 Cuéntame, ¿cuál es tu tradición favorita?`
+📏 Área techada: corresponde a la superficie cubierta de la propiedad.
+
+Conocer esta diferencia te permitirá comparar propiedades y evaluar mejor su precio.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Miercoles 23 de diciembre",
-            imagenes: ["img/23.jpg"],
-            copy: `🏡 DEPARTAMENTO CON AIRES PROPIOS | SURCO
+            diaSemana: "Martes 29 de diciembre",
+            imagenes: ["img/29.jpg"],
+            copy: `☀️ ¿Tu hogar está listo para el verano?
 
-💰 US$ 130,000 (negociable)
+Disfruta de esta temporada con pequeños cambios que hacen la diferencia.
+
+🌿 Protege tus plantas del sol intenso.
+🪟 Regula la entrada de luz y calor.
+🧹 Acondiciona terrazas y balcones.
+💧 Revisa grifos y posibles filtraciones.
+
+Prepara tu hogar para disfrutar de espacios más frescos, cómodos y acogedores.
+
+🏡 ¿Qué es lo primero que preparas en casa cuando llega el verano?`
+        },
+
+        {
+            tipo: "video",
+            diaSemana: "Miercoles 30 de diciembre",
+            imagenes: ["img/30.jpg"],
+            copy: `🏡 ¡MÁS ESPACIO, MÁS POSIBILIDADES! | SURCO
+
+Departamento en venta con aires propios, ideal para crear nuevos ambientes a tu gusto.
+
 📍 Av. Guardia Civil.
+💰 US$ 130,000 (negociable)
 
 ▪️ 90 m² + aires independizados.
 ▪️ 4 dormitorios y 3 baños.
-▪️ Piso 9 con vista exterior.
+▪️ Noveno piso con vista exterior.
 ▪️ 1 cochera.
 
-✨ ¡Diseña tu propia terraza y amplía tus posibilidades!
+✨ Imagina tu propia terraza, una zona de parrilla o un espacio para disfrutar en familia.
 
-📲 ¡Agenda tu visita!`
+📲 ¡Conócelo y descubre todo su potencial!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Jueves 24 de diciembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🎄 La magia de la Navidad está en los momentos que compartimos.
+            diaSemana: "Jueves 31 de diciembre",
+            imagenes: ["img/31.jpg"],
+            copy: `✨ ¡Nuevos sueños, nuevos comienzos!
 
-Que sus hogares se llenen de abrazos, alegría y recuerdos inolvidables. 🏡
+Que 2027 llegue con grandes oportunidades y un lugar especial donde hacer realidad tus sueños.
 
-Gracias por su confianza y por permitirme ser parte de sus proyectos durante este año.
+Gracias de corazón a quienes confiaron en mí durante 2026 y me permitieron acompañarlos en sus proyectos inmobiliarios.
 
-✨ ¡Feliz Navidad, llena de amor y unión familiar!
+🥂 Que este nuevo año esté lleno de salud, alegría y metas cumplidas.
 
-Con cariño, Angela.`
-        },
+¡Feliz Año Nuevo!
 
-        {
-            tipo: "video",
-            diaSemana: "Sábado 26 de diciembre",
-            imagenes: ["img/26.jpg"],
-            copy: `☀️ ¿Buscas un departamento fresco para el verano?
-
-Antes de comprar o alquilar, presta atención a estos detalles:
-
-🧭 Orientación de las ventanas y exposición al sol.
-🍃 Ventilación cruzada para favorecer la circulación del aire.
-🌳 Presencia de árboles y espacios con sombra.
-🏢 Aislamiento térmico de techos y paredes.
-
-Una buena elección puede mejorar tu confort y reducir el consumo de aire acondicionado.
-
-🏡 Tu próximo hogar debe sentirse tan bien como se ve.`
+Con cariño,
+Angela`
         }
     ]
 };
